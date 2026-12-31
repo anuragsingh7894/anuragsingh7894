@@ -55,6 +55,8 @@ Years Experience
 <h2>2 → 4</h2>
 Daily Leads / Officer
 </td>
+</tr>
+<tr>
 <td align="center">
 <h2>3h → 15m</h2>
 E-way Bill Processing
@@ -193,11 +195,14 @@ Google Apps Script automation with static remark preservation.
 
 ### BUSINESS INTELLIGENCE & VISUALIZATION
 
-<img src="https://skillicons.dev/icons?i=powerbi,tableau&theme=dark" />
+<img src="https://img.shields.io/badge/Power%20BI-0B1017?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
+<img src="https://img.shields.io/badge/Tableau-0B1017?style=for-the-badge&logo=tableau&logoColor=7FFFD4" />
 
 ### AUTOMATION & DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,streamlit,jupyter&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<img src="https://img.shields.io/badge/Streamlit-0B1017?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" />
+<img src="https://img.shields.io/badge/Jupyter-0B1017?style=for-the-badge&logo=jupyter&logoColor=F37626" />
 
 ### DATA PROCESSING
 
@@ -215,11 +220,7 @@ Google Apps Script automation with static remark preservation.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anuragsingh7894&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5D4&icon_color=8B5CF6&text_color=FFFFFF" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=anuragsingh7894&theme=tokyonight&hide_border=true&background=050816&ring=00F5D4&fire=8B5CF6&currStreakLabel=00F5D4" />
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragsingh7894&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5D4&text_color=FFFFFF" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=anuragsingh7894&theme=tokyonight&hide_border=true&background=050816&ring=00F5D4&fire=8B5CF6&currStreakLabel=00F5D4" alt="GitHub contribution streak" />
 
 </div>
 
