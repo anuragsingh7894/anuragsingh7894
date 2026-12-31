@@ -1,255 +1,126 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:102A43,100:00F5D4&height=200&section=header&text=ANURAG%20SINGH&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20%7C%20AI%20%7C%20MACHINE%20LEARNING&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00F5D4&center=true&vCenter=true&width=750&lines=DATA+%26+OPERATIONS+ANALYTICS;MACHINE+LEARNING+ENTHUSIAST;BUSINESS+INTELLIGENCE+DEVELOPER;AUTOMATING+THE+FUTURE+WITH+DATA" alt="Typing SVG" />
-
-**Turning raw data into intelligence. Turning intelligence into impact.**
-
-[◈ PORTFOLIO](https://github.com/anuragsingh7894/anurag-sci-fi-portfolio) · [LINKEDIN](https://www.linkedin.com/in/anurag-singh-453304169/) · [GITHUB](https://github.com/anuragsingh7894)
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00F5D4?style=for-the-badge&labelColor=050816" />
-<img src="https://img.shields.io/badge/FOCUS-DATA%20SCIENCE-8B5CF6?style=for-the-badge&labelColor=050816" />
-<img src="https://img.shields.io/badge/MODE-ANALYTICS-00B4D8?style=for-the-badge&labelColor=050816" />
-
+  <img src="./assets/hero.svg" alt="Anurag Singh — Data, BI &amp; Operations Analytics" width="100%" />
 </div>
 
----
+<p align="center">
+  <a href="https://github.com/anuragsingh7894/anurag-sci-fi-portfolio"><img src="https://img.shields.io/badge/Portfolio-16_Projects-10B981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f0f12" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/anurag-singh-453304169/"><img src="https://img.shields.io/badge/LinkedIn-Anurag_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0f12" alt="LinkedIn" /></a>
+  <a href="https://github.com/anuragsingh7894?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-3B82F6?style=for-the-badge&logo=github&logoColor=white&labelColor=0f0f12" alt="GitHub Repositories" /></a>
+  <a href="mailto:anuragsinghkumar7894@gmail.com"><img src="https://img.shields.io/badge/Email-anuragsinghkumar7894-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0f12" alt="Email" /></a>
+</p>
 
-<h2 align="center">◈ SYSTEM PROFILE</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Data_%26_ML-8ab4ff?style=flat-square&logo=python&logoColor=8ab4ff&labelColor=0f0f12" alt="Python" />
+  <img src="https://img.shields.io/badge/Power_BI-DAX_%26_BI-F2C811?style=flat-square&logo=powerbi&logoColor=F2C811&labelColor=0f0f12" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-Dashboards-7FFFD4?style=flat-square&logo=tableau&logoColor=7FFFD4&labelColor=0f0f12" alt="Tableau" />
+  <img src="https://img.shields.io/badge/TensorFlow-Deep_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=FF6F00&labelColor=0f0f12" alt="TensorFlow" />
+  <a href="https://github.com/anuragsingh7894?tab=followers"><img src="https://img.shields.io/github/followers/anuragsingh7894?style=flat-square&logo=github&label=Followers&color=3B82F6&labelColor=0f0f12" alt="GitHub followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=anuragsingh7894&label=Views&color=8ab4ff&style=flat-square&labelColor=0f0f12" alt="Profile views" />
+</p>
 
-<img align="right" width="160" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" />
+<br/>
 
-```yaml
-IDENTITY:
-  name: Anurag Singh
-  role: MIS & Operations Analytics
-  experience: 5+ Years
-  specialization:
-    - Business Intelligence
-    - Data Analytics
-    - Machine Learning
-    - Process Automation
+<img src="./assets/metrics.svg" alt="5+ years experience · ~2 to 4 daily leads per officer · 3h to 15m e-way bill automation · 16 ML, BI & automation projects" width="100%" />
 
-MISSION:
-  transform: Raw Data
-  into: Actionable Intelligence
-  objective: Smarter Business Decisions
+<br/><br/>
+
+<img src="./assets/s-about.svg" alt="01 / About" width="100%" />
+
+<table border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td valign="middle" width="58%" style="border:none;">
+
+- 🔭 **Now:** Building predictive ML models, interactive Streamlit apps & Power BI / Tableau dashboards
+- 📊 **Analytics:** Turning operational data into executive KPIs, reporting pipelines & BI systems
+- 💼 **Before:** **HDFC Sales** (LMS & Sales Analytics, Delhi) · **Zepto** (Operations & E-Way Bill Automation, Delhi)
+- 🎯 **Open to:** Data Analyst · BI Developer · MIS & Operations Analytics · ML Analyst
+- 🛠️ **Core Stack:** Python · SQL · Power BI · Tableau · TensorFlow · Scikit-learn · Google Apps Script
+- ⚡ **Impact:** Cut e-way bill processing **3h → 15 min (−92%)** · Doubled daily leads **~2 → 4 (+100%)**
+
+</td>
+<td valign="middle" width="42%" style="border:none;" align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Coding animation" width="100%" />
+</td>
+</tr>
+</table>
+
+> I'm an **MIS & Operations Analytics** professional with **5+ years of experience** transforming raw operational data into automated reporting systems, executive BI dashboards, and predictive machine learning models using **Python, SQL, Power BI, Tableau, and Google Apps Script**.
+>
+> I work with a **data-to-decisions mindset** — bridging real-world sales and warehouse operations with regression, neural networks, clustering, computer vision, and spreadsheet automation to ship practical, measurable outcomes.
+
+<details>
+<summary><b>▸ Press to expand: <code>anurag = {…}</code></b></summary>
+
+```python
+anurag = {
+    "title"      : "Data, BI & Operations Analytics",
+    "location"   : "Delhi, India 🇮🇳",
+    "experience" : "5+ years (MIS, Sales & Warehouse Operations)",
+    "languages"  : ["Python", "SQL", "JavaScript", "HTML/CSS"],
+    "ml_and_dl"  : ["Scikit-learn", "TensorFlow", "Keras", "Extra Trees", "SVM", "CNN", "K-Means"],
+    "bi_tools"   : ["Power BI", "DAX", "Power Query", "Tableau", "Looker Studio", "Plotly"],
+    "automation" : ["Google Apps Script", "Salesforce", "Google Sheets", "Advanced Excel", "Streamlit"],
+    "key_metrics": {
+        "eway_bill_turnaround" : "3 hours → 15 mins  (−92%)",
+        "daily_leads_officer"  : "~2 → 4 daily leads (+100%)",
+        "churn_ann_accuracy"   : "86.20% held-out test accuracy",
+        "house_price_model"    : "0.832 R² on log-transformed prices",
+        "ev_adoption_bi"       : "150K+ EV registrations analyzed",
+    },
+    "open_to"    : ["Data Analyst", "BI Developer", "Operations Analytics", "ML Analyst"],
+    "projects"   : "16 shipped across ML, BI & Process Automation",
+}
 ```
 
-MIS and operations analytics professional with **5+ years of experience** in business reporting, data quality, performance analysis and automation.
+</details>
 
-I combine real-world business operations experience with Python, SQL, BI tools and machine learning to solve practical business problems.
+<br/>
 
-<br clear="right"/>
+<img src="./assets/s-shipped.svg" alt="02 / Analytics & ML wins" width="100%" />
 
-<h2 align="center">◈ PERFORMANCE METRICS</h2>
+<img src="./assets/projects.svg" alt="Analytics & ML wins: House Price Predictor, Customer Churn ANN, EV Adoption Insights, E-Way & CRM Sync, LMS Lead Reporting" width="100%" />
 
-<table width="100%">
-<tr>
-<td align="center">
-<h2>5+</h2>
-Years Experience
-</td>
-<td align="center">
-<h2>2 → 4</h2>
-Daily Leads / Officer
-</td>
-</tr>
-<tr>
-<td align="center">
-<h2>3h → 15m</h2>
-E-way Bill Processing
-</td>
-<td align="center">
-<h2>16</h2>
-Projects
-</td>
-</tr>
-</table>
+<br/>
 
-<h2 align="center">◈ PROJECT DATABASE // SELECTED MISSIONS</h2>
+<img src="./assets/s-live.svg" alt="03 / Featured repos" width="100%" />
 
-<table width="100%">
-<tr>
-<td width="50%" align="center">
+<p align="center">
+  <a href="https://github.com/anuragsingh7894/Bank_Customer_Churn_Predictor"><img src="./assets/live-churn.svg" alt="Customer Churn ANN — repo" width="32%" /></a>
+  <a href="https://github.com/anuragsingh7894/House-Price-Prediction-ML-Project"><img src="./assets/live-houseprice.svg" alt="YESBROKER Price ML — repo" width="32%" /></a>
+  <a href="https://github.com/anuragsingh7894/EV_Data_Analysis_Dashboard_PowerBi_"><img src="./assets/live-ev.svg" alt="EV Adoption Insights — repo" width="32%" /></a>
+</p>
 
-<img src="https://img.shields.io/badge/01-PREDICTIVE_AI-00F5D4?style=for-the-badge&labelColor=050816"/>
+<p align="center"><sub>Click a card to open the repository · <a href="https://github.com/anuragsingh7894/anurag-sci-fi-portfolio">see all 16 projects on my portfolio →</a></sub></p>
 
-### House Price Prediction
+<br/>
 
-Machine Learning regression model.
+<img src="./assets/s-stack.svg" alt="04 / Tech stack" width="100%" />
 
-**R² Score: 0.832**
+<img src="./assets/stack.svg" alt="Tech stack: Python · SQL · Scikit-learn · TensorFlow · Keras · Power BI · DAX · Tableau · Google Apps Script · Salesforce · Excel · Streamlit" width="100%" />
 
-[ACCESS REPOSITORY ↗](https://github.com/anuragsingh7894/House-Price-Prediction-ML-Project)
+<br/>
 
-</td>
-<td width="50%" align="center">
+<img src="./assets/s-activity.svg" alt="05 / Activity" width="100%" />
 
-<img src="https://img.shields.io/badge/02-CUSTOMER_INTELLIGENCE-8B5CF6?style=for-the-badge&labelColor=050816"/>
+<p align="center">
+  <img width="92%" src="https://streak-stats.demolab.com/?user=anuragsingh7894&background=09090b&border=25252c&stroke=25252c&ring=8ab4ff&fire=b794f6&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=8ab4ff&sideLabels=c8c8d0&dates=8b8b96&border_radius=20" alt="GitHub streak stats" />
+</p>
 
-### Bank Customer Churn
+> 📌 Building across **Predictive ML, Deep Learning & BI Automation** — Regression · Classification · Clustering · CNNs · DAX &nbsp;|&nbsp; Stack: **Python & SQL**
 
-Predicting customer churn using ML.
+<br/>
 
-**Accuracy: 86.20%**
+<img src="./assets/s-experience.svg" alt="06 / Experience & Impact" width="100%" />
 
-[ACCESS REPOSITORY ↗](https://github.com/anuragsingh7894/Bank_Customer_Churn_Predictor)
+<img src="./assets/experience.svg" alt="Experience & Impact: HDFC Sales Pvt. Ltd., Zepto (Kirana Kart Pvt. Ltd.), Predictive ML & Deep Learning Portfolio, BI Dashboards & Workflow Automation" width="100%" />
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
+<br/>
 
-<img src="https://img.shields.io/badge/03-BUSINESS_INTELLIGENCE-00B4D8?style=for-the-badge&labelColor=050816"/>
+<img src="./assets/footer.svg" alt="Clear signals. Better decisions." width="100%" />
 
-### EV Data Analytics
-
-Power BI dashboard exploring electric vehicle registrations.
-
-**150K+ Registrations**
-
-[ACCESS REPOSITORY ↗](https://github.com/anuragsingh7894/EV_Data_Analysis_Dashboard_PowerBi_)
-
-</td>
-<td width="50%" align="center">
-
-<img src="https://img.shields.io/badge/04-RECOMMENDATION_ENGINE-FF4D9D?style=for-the-badge&labelColor=050816"/>
-
-### Crunchy Anime Recommendation
-
-Metadata-based recommendation system.
-
-[ACCESS REPOSITORY ↗](https://github.com/anuragsingh7894/Crunchy-Anime-Recommendation)
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-<img src="https://img.shields.io/badge/05-WORKFLOW_AUTOMATION-00F5D4?style=for-the-badge&labelColor=050816"/>
-
-### Gmail to Google Sheets
-
-Automated CSV extraction and reporting.
-
-[ACCESS REPOSITORY ↗](https://github.com/anuragsingh7894/Gmail-Attachment-to-Sheet-Report-Mailer)
-
-</td>
-<td width="50%" align="center">
-
-<img src="https://img.shields.io/badge/06-CRM_AUTOMATION-8B5CF6?style=for-the-badge&labelColor=050816"/>
-
-### Smart CRM Synchronization
-
-Google Apps Script automation with static remark preservation.
-
-[ACCESS REPOSITORY ↗](https://github.com/anuragsingh7894/Google-Apps-Script-Smart-CRM-Sync-with-Static-Remark-Preservation)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/anuragsingh7894/anurag-sci-fi-portfolio">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00F5D4?style=for-the-badge&logo=github&logoColor=white&labelColor=050816"/>
-</a>
-
-</div>
-
----
-
-<h2 align="center">◈ PROFESSIONAL EXPERIENCE // CAREER LOG</h2>
-
-### ▸ HDFC Sales Pvt. Ltd.
-**MIS Executive / LMS Coordinator**
-
-`JAN 2023 — DEC 2026`
-
-- Automated Salesforce lead reporting and performance tracking.
-- Developed business dashboards and management reports.
-- Improved daily leads per sales officer from approximately 2 to 4.
-- Streamlined reporting workflows using Google Apps Script and Google Sheets.
-
-### ▸ Zepto — Kirana Kart Pvt. Ltd.
-**MIS Executive / Data Coordinator**
-
-`FEB 2021 — JAN 2023`
-
-- Supported warehouse and inventory operations.
-- Automated e-way bill generation.
-- Reduced processing time from 3 hours to 15 minutes.
-- Improved operational reporting and data management.
-
----
-
-<h2 align="center">◈ TECHNOLOGY ARSENAL</h2>
-
-<div align="center">
-
-### PROGRAMMING & DATA SCIENCE
-
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,tensorflow,sklearn&theme=dark" />
-
-### BUSINESS INTELLIGENCE & VISUALIZATION
-
-<img src="https://img.shields.io/badge/Power%20BI-0B1017?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
-<img src="https://img.shields.io/badge/Tableau-0B1017?style=for-the-badge&logo=tableau&logoColor=7FFFD4" />
-
-### AUTOMATION & DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-<img src="https://img.shields.io/badge/Streamlit-0B1017?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" />
-<img src="https://img.shields.io/badge/Jupyter-0B1017?style=for-the-badge&logo=jupyter&logoColor=F37626" />
-
-### DATA PROCESSING
-
-`Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Plotly` · `DAX` · `Power Query`
-
-### BUSINESS AUTOMATION
-
-`Advanced Excel` · `Google Sheets` · `Google Apps Script` · `Salesforce`
-
-</div>
-
----
-
-<h2 align="center">◈ GITHUB ACTIVITY // LIVE TELEMETRY</h2>
-
-<div align="center">
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=anuragsingh7894&theme=tokyonight&hide_border=true&background=050816&ring=00F5D4&fire=8B5CF6&currStreakLabel=00F5D4" alt="GitHub contribution streak" />
-
-</div>
-
----
-
-<h2 align="center">◈ CURRENT MISSION</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LEARNING-DATA%20SCIENCE-00F5D4?style=for-the-badge&labelColor=050816" />
-
-**Exploring the intersection of Data Science, Machine Learning, AI and Business Intelligence.**
-
-Building intelligent systems. Automating repetitive work. Solving real-world problems.
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:102A43,100:050816&height=120&section=footer&animation=fadeIn" width="100%" />
-
-### `CLEAR SIGNALS. BETTER DECISIONS.`
-
-**SYSTEM STATUS: ALWAYS LEARNING // ALWAYS BUILDING**
-
-<a href="https://github.com/anuragsingh7894">
-<img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-00F5D4?style=for-the-badge&logo=github&logoColor=white&labelColor=050816"/>
-</a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/anuragsingh7894/anurag-sci-fi-portfolio">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/anurag-singh-453304169/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/anuragsingh7894?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="mailto:anuragsinghkumar7894@gmail.com">Email</a>
+</p>
