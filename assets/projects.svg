@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="872" viewBox="0 0 1200 872" fill="none" role="img">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+@keyframes dash{to{stroke-dashoffset:-16}}
+.flow{stroke-dasharray:4 4;animation:dash 1s linear infinite}
+</style>
+<defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".30"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><radialGradient id="p0" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#8ab4ff" stop-opacity=".22"/><stop offset="1" stop-color="#8ab4ff" stop-opacity="0"/></radialGradient><radialGradient id="p1" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#b794f6" stop-opacity=".22"/><stop offset="1" stop-color="#b794f6" stop-opacity="0"/></radialGradient><radialGradient id="p2" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#34d399" stop-opacity=".22"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient><radialGradient id="p3" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".22"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient><radialGradient id="p4" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#fbbf24" stop-opacity=".22"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient></defs>
+<g class="rise" style="animation-delay:0.00s">
+<rect x="0.5" y="0.5" width="719" height="423" rx="26" fill="#0e0e11" stroke="#25252c"/>
+<rect x="0.5" y="0.5" width="719" height="423" rx="26" fill="url(#p0)"/>
+<rect x="26" y="1" width="668" height="1" fill="url(#edge)"/>
+<rect x="32" y="30" width="166" height="28" rx="14" fill="#8ab4ff" fill-opacity=".10" stroke="#8ab4ff" stroke-opacity=".35"/>
+<circle cx="47" cy="44" r="3.5" fill="#8ab4ff"/>
+<text class="m" x="60" y="48.5" font-size="12.5" letter-spacing="1.4" fill="#8ab4ff">PREDICTIVE ML</text>
+<text x="32" y="108" font-size="30" font-weight="700" letter-spacing="-.6" fill="#fafafa">House Price Predictor</text>
+<text x="32" y="146" font-size="16.5" fill="#8b8b96">Extra Trees regression pipeline trained on</text>
+<text x="32" y="171" font-size="16.5" fill="#8b8b96">log-transformed property listings with</text>
+<text x="32" y="196" font-size="16.5" fill="#8b8b96">interactive Streamlit valuation insights.</text>
+<text x="688" y="118" font-size="72" font-weight="700" letter-spacing="-2.5" text-anchor="end" fill="#8ab4ff">0.832</text>
+<text x="688" y="152" font-size="16" text-anchor="end" fill="#8b8b96">R² validation score,</text>
+<text x="688" y="174" font-size="16" text-anchor="end" fill="#8b8b96">20% holdout split</text>
+<rect x="32" y="236" width="106" height="38" rx="12" fill="#14141a" stroke="#2a2a33"/>
+<text class="m" x="85.0" y="260.5" font-size="14" text-anchor="middle" fill="#c8c8d0">raw.csv</text>
+<line class="flow" x1="144" y1="255" x2="172" y2="255" stroke="#8ab4ff" stroke-width="1.6"/>
+<path d="M168 250 L174 255 L168 260" stroke="#8ab4ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="180" y="236" width="128" height="38" rx="12" fill="#14141a" stroke="#2a2a33"/>
+<text class="m" x="244.0" y="260.5" font-size="14" text-anchor="middle" fill="#c8c8d0">ExtraTrees</text>
+<line class="flow" x1="314" y1="255" x2="342" y2="255" stroke="#8ab4ff" stroke-width="1.6"/>
+<path d="M338 250 L344 255 L338 260" stroke="#8ab4ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="350" y="236" width="114" height="38" rx="12" fill="#14141a" stroke="#2a2a33"/>
+<text class="m" x="407.0" y="260.5" font-size="14" text-anchor="middle" fill="#c8c8d0">Price (₹)</text>
+<rect x="32" y="366" width="86" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="47" cy="380.0" r="3.5" fill="#8ab4ff"/><text class="m" x="59" y="384.725" font-size="13.5" fill="#c8c8d0">Python</text><rect x="126" y="366" width="128" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="141" cy="380.0" r="3.5" fill="#8ab4ff"/><text class="m" x="153" y="384.725" font-size="13.5" fill="#c8c8d0">Extra Trees</text><rect x="262" y="366" width="111" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="277" cy="380.0" r="3.5" fill="#8ab4ff"/><text class="m" x="289" y="384.725" font-size="13.5" fill="#c8c8d0">Streamlit</text><rect x="381" y="366" width="61" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="396" cy="380.0" r="3.5" fill="#8ab4ff"/><text class="m" x="408" y="384.725" font-size="13.5" fill="#c8c8d0">EDA</text>
+</g>
+<g class="rise" style="animation-delay:0.10s">
+<rect x="744.5" y="0.5" width="455" height="423" rx="26" fill="#0e0e11" stroke="#25252c"/>
+<rect x="744.5" y="0.5" width="455" height="423" rx="26" fill="url(#p1)"/>
+<rect x="770" y="1" width="404" height="1" fill="url(#edge)"/>
+<rect x="776" y="30" width="166" height="28" rx="14" fill="#b794f6" fill-opacity=".10" stroke="#b794f6" stroke-opacity=".35"/>
+<circle cx="791" cy="44" r="3.5" fill="#b794f6"/>
+<text class="m" x="804" y="48.5" font-size="12.5" letter-spacing="1.4" fill="#b794f6">DEEP LEARNING</text>
+<text x="776" y="108" font-size="30" font-weight="700" letter-spacing="-.6" fill="#fafafa">Customer Churn ANN</text>
+<text x="776" y="146" font-size="16.5" fill="#8b8b96">Keras neural network with outlier</text>
+<text x="776" y="171" font-size="16.5" fill="#8b8b96">clipping, ColumnTransformer and</text>
+<text x="776" y="196" font-size="16.5" fill="#8b8b96">threshold churn scoring.</text>
+<text x="776" y="262" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#b794f6">86.20%</text>
+<text x="776" y="290" font-size="16" fill="#8b8b96">held-out test accuracy</text>
+<rect x="776" y="330" width="120" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="791" cy="344.0" r="3.5" fill="#b794f6"/><text class="m" x="803" y="348.725" font-size="13.5" fill="#c8c8d0">TensorFlow</text><rect x="904" y="330" width="78" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="919" cy="344.0" r="3.5" fill="#b794f6"/><text class="m" x="931" y="348.725" font-size="13.5" fill="#c8c8d0">Keras</text><rect x="990" y="330" width="136" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="1005" cy="344.0" r="3.5" fill="#b794f6"/><text class="m" x="1017" y="348.725" font-size="13.5" fill="#c8c8d0">Scikit-learn</text><rect x="776" y="366" width="111" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="791" cy="380.0" r="3.5" fill="#b794f6"/><text class="m" x="803" y="384.725" font-size="13.5" fill="#c8c8d0">Streamlit</text>
+</g>
+<g class="rise" style="animation-delay:0.20s">
+<rect x="0.5" y="448.5" width="383" height="423" rx="26" fill="#0e0e11" stroke="#25252c"/>
+<rect x="0.5" y="448.5" width="383" height="423" rx="26" fill="url(#p2)"/>
+<rect x="26" y="449" width="332" height="1" fill="url(#edge)"/>
+<rect x="32" y="478" width="210" height="28" rx="14" fill="#34d399" fill-opacity=".10" stroke="#34d399" stroke-opacity=".35"/>
+<circle cx="47" cy="492" r="3.5" fill="#34d399"/>
+<text class="m" x="60" y="496.5" font-size="12.5" letter-spacing="1.4" fill="#34d399">BI &amp; DASHBOARDS</text>
+<text x="32" y="556" font-size="30" font-weight="700" letter-spacing="-.6" fill="#fafafa">EV Adoption Insights</text>
+<text x="32" y="594" font-size="16.5" fill="#8b8b96">Power BI &amp; Tableau reports</text>
+<text x="32" y="619" font-size="16.5" fill="#8b8b96">analyzing OEM share, range, CAFV</text>
+<text x="32" y="644" font-size="16.5" fill="#8b8b96">eligibility and state trends.</text>
+<text x="32" y="710" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#34d399">150K+</text>
+<text x="32" y="738" font-size="16" fill="#8b8b96">EV registrations modeled</text>
+<rect x="32" y="778" width="103" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="47" cy="792.0" r="3.5" fill="#34d399"/><text class="m" x="59" y="796.725" font-size="13.5" fill="#c8c8d0">Power BI</text><rect x="143" y="778" width="61" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="158" cy="792.0" r="3.5" fill="#34d399"/><text class="m" x="170" y="796.725" font-size="13.5" fill="#c8c8d0">DAX</text><rect x="212" y="778" width="128" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="227" cy="792.0" r="3.5" fill="#34d399"/><text class="m" x="239" y="796.725" font-size="13.5" fill="#c8c8d0">Power Query</text><rect x="32" y="814" width="95" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="47" cy="828.0" r="3.5" fill="#34d399"/><text class="m" x="59" y="832.725" font-size="13.5" fill="#c8c8d0">Tableau</text>
+</g>
+<g class="rise" style="animation-delay:0.30s">
+<rect x="408.5" y="448.5" width="383" height="423" rx="26" fill="#0e0e11" stroke="#25252c"/>
+<rect x="408.5" y="448.5" width="383" height="423" rx="26" fill="url(#p3)"/>
+<rect x="434" y="449" width="332" height="1" fill="url(#edge)"/>
+<rect x="440" y="478" width="166" height="28" rx="14" fill="#2dd4bf" fill-opacity=".10" stroke="#2dd4bf" stroke-opacity=".35"/>
+<circle cx="455" cy="492" r="3.5" fill="#2dd4bf"/>
+<text class="m" x="468" y="496.5" font-size="12.5" letter-spacing="1.4" fill="#2dd4bf">AUTOMATION</text>
+<text x="440" y="556" font-size="30" font-weight="700" letter-spacing="-.6" fill="#fafafa">E-Way &amp; CRM Sync</text>
+<text x="440" y="594" font-size="16.5" fill="#8b8b96">Automated e-way bill generation at</text>
+<text x="440" y="619" font-size="16.5" fill="#8b8b96">Zepto plus Google Apps Script</text>
+<text x="440" y="644" font-size="16.5" fill="#8b8b96">CRM remark preservation.</text>
+<text x="440" y="710" font-size="48" font-weight="700" letter-spacing="-1.5" fill="#2dd4bf">3h → 15m</text>
+<text x="440" y="738" font-size="16" fill="#8b8b96">−92% ops turnaround time</text>
+<rect x="440" y="778" width="128" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="455" cy="792.0" r="3.5" fill="#2dd4bf"/><text class="m" x="467" y="796.725" font-size="13.5" fill="#c8c8d0">Apps Script</text><rect x="576" y="778" width="86" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="591" cy="792.0" r="3.5" fill="#2dd4bf"/><text class="m" x="603" y="796.725" font-size="13.5" fill="#c8c8d0">Sheets</text><rect x="440" y="814" width="120" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="455" cy="828.0" r="3.5" fill="#2dd4bf"/><text class="m" x="467" y="832.725" font-size="13.5" fill="#c8c8d0">Salesforce</text>
+</g>
+<g class="rise" style="animation-delay:0.40s">
+<rect x="816.5" y="448.5" width="383" height="423" rx="26" fill="#0e0e11" stroke="#25252c"/>
+<rect x="816.5" y="448.5" width="383" height="423" rx="26" fill="url(#p4)"/>
+<rect x="842" y="449" width="332" height="1" fill="url(#edge)"/>
+<rect x="848" y="478" width="188" height="28" rx="14" fill="#fbbf24" fill-opacity=".10" stroke="#fbbf24" stroke-opacity=".35"/>
+<circle cx="863" cy="492" r="3.5" fill="#fbbf24"/>
+<text class="m" x="876" y="496.5" font-size="12.5" letter-spacing="1.4" fill="#fbbf24">SALES ANALYTICS</text>
+<text x="848" y="556" font-size="30" font-weight="700" letter-spacing="-.6" fill="#fafafa">LMS Lead Reporting</text>
+<text x="848" y="594" font-size="16.5" fill="#8b8b96">Automated Salesforce lead</text>
+<text x="848" y="619" font-size="16.5" fill="#8b8b96">pipelines and regional scorecards</text>
+<text x="848" y="644" font-size="16.5" fill="#8b8b96">at HDFC Sales.</text>
+<text x="848" y="710" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#fbbf24">~2 → 4</text>
+<text x="848" y="738" font-size="16" fill="#8b8b96">daily leads per sales officer</text>
+<rect x="848" y="778" width="103" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="863" cy="792.0" r="3.5" fill="#fbbf24"/><text class="m" x="875" y="796.725" font-size="13.5" fill="#c8c8d0">Power BI</text><rect x="959" y="778" width="120" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="974" cy="792.0" r="3.5" fill="#fbbf24"/><text class="m" x="986" y="796.725" font-size="13.5" fill="#c8c8d0">Salesforce</text><rect x="1087" y="778" width="78" height="28" rx="14.0" fill="#14141a" stroke="#2a2a33"/><circle cx="1102" cy="792.0" r="3.5" fill="#fbbf24"/><text class="m" x="1114" y="796.725" font-size="13.5" fill="#c8c8d0">Excel</text>
+</g>
+</svg>
